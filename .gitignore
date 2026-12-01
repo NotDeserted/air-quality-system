@@ -1,0 +1,27 @@
+# Pliki z hasłami i konfiguracją
+Dane.env
+.env
+*.env
+
+# Środowisko wirtualne Pythona i pliki tymczasowe
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Zbiory danych i wagi modeli
+data/
+*.csv
+*.xlsx
+*.pt
+*.joblib
+*.zip
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
+
+# Zachowaj wytrenowane artefakty modeli pod wdrożenie produkcyjne
+!backend/saved_models/
+!backend/saved_models/**

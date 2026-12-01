@@ -1,0 +1,64 @@
+{
+  "trained_at": "2026-11-26 15:04:28",
+  "targets": [
+    "pm10",
+    "no2"
+  ],
+  "feature_cols": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "wind_x",
+    "wind_y",
+    "pressure",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "pm10_lag1",
+    "pm10_lag2",
+    "pm10_lag24",
+    "no2_lag1",
+    "no2_lag2",
+    "no2_lag24",
+    "temperature_lag1",
+    "temperature_lag2",
+    "temperature_lag24",
+    "wind_speed_lag1",
+    "wind_speed_lag2",
+    "wind_speed_lag24",
+    "pm10_roll6_mean",
+    "pm10_roll24_mean",
+    "pm10_roll24_std",
+    "no2_roll6_mean",
+    "no2_roll24_mean",
+    "no2_roll24_std"
+  ],
+  "lookback_window": 24,
+  "lstm_params": {
+    "input_dim": 28,
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "output_dim": 2
+  },
+  "test_metrics": [
+    {
+      "Parametr": "PM10",
+      "XGB_MAE": 2.03,
+      "XGB_RMSE": 3.35,
+      "XGB_R2": 0.802,
+      "LSTM_MAE": 3.51,
+      "LSTM_RMSE": 5.15,
+      "LSTM_R2": 0.53
+    },
+    {
+      "Parametr": "NO2",
+      "XGB_MAE": 1.95,
+      "XGB_RMSE": 3.3,
+      "XGB_R2": 0.823,
+      "LSTM_MAE": 2.78,
+      "LSTM_RMSE": 4.37,
+      "LSTM_R2": 0.69
+    }
+  ]
+}
